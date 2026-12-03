@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#1A1A1A">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AIMBOT FREE FIRE VN"
+        android:textColor="#00FF00"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Checking..."
+        android:textColor="#FFFFFF"
+        android:padding="12dp"
+        android:background="#333333"
+        android:layout_marginBottom="20dp"/>
+
+    <Button android:id="@+id/btnCapture" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="1. Cấp quyền chụp màn hình" android:layout_marginBottom="12dp"/>
+    <Button android:id="@+id/btnAccessibility" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="2. Bật Accessibility (Vuốt)" android:layout_marginBottom="12dp"/>
+    <Button android:id="@+id/btnOverlay" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="3. Bật Overlay (Nút nổi)" android:layout_marginBottom="24dp"/>
+
+    <Switch
+        android:id="@+id/swEnable"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KÍCH HOẠT AIMBOT"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"/>
+</LinearLayout>
